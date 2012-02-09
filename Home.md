@@ -1,1 +1,2 @@
-Welcome to the elfOS wiki!
+# elfOS
+elfOS is a platform for deploying and execution ELF (Executable and Linkable Format) files.
