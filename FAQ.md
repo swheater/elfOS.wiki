@@ -1,5 +1,5 @@
 # FAQ
 
-Why?
+## Why?
 
-?
+_Because?_
