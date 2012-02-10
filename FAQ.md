@@ -2,4 +2,4 @@
 
 ## Why?
 
-_Because?_
+_Because!_
