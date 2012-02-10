@@ -10,4 +10,9 @@
 
 * _.bss_: uninitialised data (zeros)
 
+## GCC Section Attribute
+
+    extern void oper(void) __attribute__ ((section (".text.elfos.name")));
+
+    extern int value __attribute__ ((section (".data.elfos.name")));
 
