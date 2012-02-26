@@ -34,7 +34,7 @@ This is the third milestone release towards the 1.0p1 prototype release.
 
 * Provide simple execution yield mechanism.
 
-## 1.0p1m4
+## 1.0p1m4 Release
 
 This is the fourth milestone release towards the 1.0p1 prototype release.
 
