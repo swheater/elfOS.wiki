@@ -2,13 +2,15 @@
 
 ## Build and install binutils
 
-    ../binutils-2.22/configure --target=arm-elf --prefix=/opt/arm-elf
-    sudo make all install
+    ../binutils-2.22/configure --target=arm-none-eabi --prefix=/opt/arm-eabi
+    make all
+    sudo make install
 
 ## Build and install gcc
 
-    ????
-    sudo make all install
+    ../gcc-4.7.0/configure --target=arm-none-eabi --prefix=/opt/arm-eabi --enable-languages=c --disable-threads --with-gnu-as --with-gnu-ld --with-newlib --disable-libssp --disable-libgcc
+    make all
+    sudo make install
 
 ## Build and install qemu
 
