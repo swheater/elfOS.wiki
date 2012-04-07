@@ -14,5 +14,6 @@
 
 ## Build and install qemu
 
-    ????
-    ????
+    ../qemu-1.0.1/configure --prefix=/opt/qemu-1.0.1
+    make all
+    sudo make install
