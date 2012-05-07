@@ -9,6 +9,7 @@ The aim is to provide a container based, fractal like, platform. Fractal like be
 ## Info
 
 * [Release Roadmap](wiki/Release Roadmap)
+* [Release Notes](wiki/Release Notes)
 * [FAQ](wiki/FAQ)
 * [Knowledge Base](wiki/Knowledge Base)
 * [Tool Chain](wiki/Tool Chain)
