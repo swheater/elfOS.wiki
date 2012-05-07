@@ -1,15 +1,5 @@
 #Release Roadmap
 
-## 1.0p1m1 Release
-
-This is the first milestone release towards the 1.0p1 prototype release.
-
-* Allow the deployment and execution of a single ELF file.
-
-    * The ELF sections types _.text_, _.bss_ and _.data_ will be supported.
-
-    * No memory protection will be provided.
-
 ## 1.0p1m2 Release
 
 This is the second milestone release towards the 1.0p1 prototype release.
