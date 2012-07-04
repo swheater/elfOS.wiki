@@ -1,5 +1,19 @@
 #Release Notes
 
+## 1.0p1m2 Release
+
+### Release date: 4th July 2012
+
+This is the second milestone release towards the 1.0p1 prototype release.
+
+* Allow the deployment and execution of multiple ELF files.
+
+    * The ELF sections types _.text_, _.bss_ and _.data_ will be supported.
+
+    * No memory protection will be provided.
+
+* Provide simple execution yield mechanism.
+
 ## 1.0p1m1.1 Release
 
 ### Release date: 11th June 2012
