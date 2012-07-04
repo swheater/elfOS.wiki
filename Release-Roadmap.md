@@ -1,15 +1,5 @@
 #Release Roadmap
 
-## 1.0p1m1.1 Release
-
-This is the feature release to the first milestone release towards the 1.0p1 prototype release.
-
-* Allow the debugging on the Raspberry Pi by adding device drivers.
-
-    * GPIO output driver, for LED output.
-
-    * mini UART output, for console output.
-
 ## 1.0p1m2 Release
 
 This is the second milestone release towards the 1.0p1 prototype release.
