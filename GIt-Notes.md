@@ -17,3 +17,7 @@
     git push origin :XpYmZ-dev
     git branch -d XpYmZ-dev
 
+### Create new branch
+
+    git checkout -b ApBmZ-dev
+    git push -u origin ApBmZ-dev
