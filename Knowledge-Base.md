@@ -1,5 +1,5 @@
 # Knowledge Base
 
-* [ELF Sections](wiki/ELF Sections)
+* [ELF Sections](ELF Sections)
 
-* [GCC Section Attributes](wiki/GCC Section Attributes)
+* [GCC Section Attributes](GCC Section Attributes)
