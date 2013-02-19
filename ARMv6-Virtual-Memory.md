@@ -4,7 +4,7 @@
 
  * b[1:0] - 00 - Translation Fault Tag
 
-** b[31:2] - XXXXXXXXXXXXXXXXXXXXXXXXXXXXXX - Ignored
+ * b[31:2] - XXXXXXXXXXXXXXXXXXXXXXXXXXXXXX - Ignored
 
 * Coarse Page Table
 
