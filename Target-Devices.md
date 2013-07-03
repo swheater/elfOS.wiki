@@ -42,5 +42,5 @@
 
 ## RaspiRobot
 
-## 
+## Serial Graphic TFT Display 1.8in
 
