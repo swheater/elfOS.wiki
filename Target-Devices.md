@@ -71,8 +71,16 @@
 
 ## BerryClip
 
+* GPIO (Input & Output)
+
 ## RasClock
+
+* I2C 
 
 ## RaspiRobot
 
+* GPIO (Input & Output)
+
 ## Serial Graphic TFT Display 1.8in
+
+* UART
