@@ -30,21 +30,36 @@
 
 ## I/O POD microSD Card
 
+* SPI
+
 ## I/O POD RTC
+
+* I2C
 
 ## I/O POD RTC-EEPROM-TEMP
 
+* I2C
+
 ## LedBorg
 
-* GPIO
+* GPIO (Output)
 
 ## PicoBorg
 
+* GPIO (Output)
+
 ## XLoBorg
+
+* I2C
 
 ## Raspberry Ladder Board
 
+* GPIO (Input & Output)
+* UART
+
 ## 16x2 LCD Pi Plate
+
+
 
 ## HotPi
 
