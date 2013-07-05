@@ -59,11 +59,15 @@
 
 ## 16x2 LCD Pi Plate
 
-
+* I2C
 
 ## HotPi
 
+* I2C
+
 ## Raspberry Pi Camera Module
+
+* MIPI/CIS
 
 ## BerryClip
 
