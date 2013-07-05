@@ -8,13 +8,25 @@
 
 ## PiFace
 
+* SPI
+
 ## Embedded Pi
+
+* GPIO (Input & Output)
+* I2C
+* SPI
 
 ## Slice of PI/O
 
+* I2C
+
 ## Pi-Lite
 
+* UART
+
 ## Slice of Radio
+
+* UART
 
 ## I/O POD microSD Card
 
@@ -23,6 +35,8 @@
 ## I/O POD RTC-EEPROM-TEMP
 
 ## LedBorg
+
+* GPIO
 
 ## PicoBorg
 
@@ -43,4 +57,3 @@
 ## RaspiRobot
 
 ## Serial Graphic TFT Display 1.8in
-
