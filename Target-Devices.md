@@ -75,11 +75,15 @@
 
 ## RasClock
 
-* I2C 
+* I2C
 
 ## RaspiRobot
 
 * GPIO (Input & Output)
+
+## PiGlow
+
+* I2C
 
 ## Serial Graphic TFT Display 1.8in
 
