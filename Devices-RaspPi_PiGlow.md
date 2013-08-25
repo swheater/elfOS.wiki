@@ -2,7 +2,7 @@
 
 ## Description
 
-![PiGlow](https://raw.github.com/wiki/swheater/elfOS/devices/RaspPi_PiGlow.jpg)
+![PiGlow](https://raw.github.com/wiki/swheater/elfOS/devices/PiGlow.png)
 
 ## Support status
 
