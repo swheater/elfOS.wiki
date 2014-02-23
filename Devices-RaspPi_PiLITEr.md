@@ -2,7 +2,7 @@
 
 ## Description
 
-![PiLLITEr](https://raw.github.com/wiki/swheater/elfOS/devices/PiLITEr.png)
+![PiLITEr](https://raw.github.com/wiki/swheater/elfOS/devices/PiLITEr.png)
 
 ## Support status
 
