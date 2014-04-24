@@ -12,6 +12,8 @@
     make all
     sudo make install
 
+May require packages: gmp-devel, mpfr-devel and libmpc-devel, to be installed.
+
 ## Build and install qemu
 
     ../qemu-1.6.0/configure --prefix=/opt/qemu-1.6.0
