@@ -12,7 +12,7 @@
     make all
     sudo make install
 
-May require packages: gmp-devel, mpfr-devel and libmpc-devel, to be installed.
+May require packages: gmp-devel, mpfr-devel and libmpc-devel (libgmp-dev libmpfr-dev and libmpc-dev for raspbian) to be installed.
 
 ## Build and install qemu
 
